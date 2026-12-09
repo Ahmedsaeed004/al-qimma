@@ -46,8 +46,15 @@
   const contactForm = document.querySelector('#contactForm');
   contactForm?.addEventListener('submit', e => {
     e.preventDefault();
-    const success = document.querySelector('.form-success');
-    success?.classList.add('show');
-    contactForm.reset();
+    const data = new FormData(contactForm);
+    const val = key => (data.get(key) || '').toString().trim();
+    const type = val('type') || 'استفسار عام';
+    const lines = ['الاسم: ' + val('name'), 'رقم الهاتف: ' + val('phone')];
+    if(val('email')) lines.push('البريد الإلكتروني: ' + val('email'));
+    lines.push('نوع الاستفسار: ' + type, '', val('message'));
+    const subject = 'استفسار من موقع القمة: ' + type;
+    window.location.href = 'mailto:elqemma7@gmail.com?subject=' +
+      encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+    document.querySelector('.form-success')?.classList.add('show');
   });
 })();

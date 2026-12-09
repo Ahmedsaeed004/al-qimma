@@ -1,11 +1,11 @@
 (() => {
   const products = [
     {id:'soap',name:'صابون العناية',category:'الصابون',image:'assets/images/products/soap.jpg',description:'منتجات صابون مصممة للاستخدام اليومي بعناية وجودة ثابتة.',features:['خيارات متعددة للاستخدام اليومي','تركيبات قابلة للتطوير حسب الاحتياج','تعبئة وتجهيز احترافي']},
-    {id:'laundry',name:'منظفات الملابس',category:'منظفات الملابس',image:'assets/images/products/laundry.jpg',description:'حلول تنظيف للغسيل تجمع بين الفعالية والاعتمادية.',features:['تنظيف فعال','خيارات روائح متعددة','أحجام وتعبئات متنوعة']},
-    {id:'surface',name:'منظفات الأسطح',category:'منظفات الأسطح',image:'assets/images/products/surface.jpg',description:'حلول عملية لتنظيف الأسطح المنزلية والمهنية.',features:['مناسب لأسطح متعددة','تركيبات عملية','خيارات تعبئة مختلفة']},
-    {id:'kitchen',name:'منظفات المطابخ',category:'منظفات المطابخ',image:'assets/images/products/kitchen.jpg',description:'منتجات مخصصة لمهام التنظيف اليومية في المطبخ.',features:['إزالة فعالة للأوساخ','استخدام عملي','تصميمات تعبئة متعددة']},
-    {id:'freshener',name:'المعطرات',category:'المعطرات',image:'assets/images/products/freshener.jpg',description:'روائح ومنتجات تعطير مصممة لتجربة منعشة ومتوازنة.',features:['روائح متنوعة','حلول منزلية متعددة','إمكانية تطوير روائح خاصة']},
-    {id:'polish',name:'منتجات التلميع',category:'التلميع',image:'assets/images/products/polish.jpg',description:'حلول تلميع للعناية بالمظهر النهائي للأسطح والمنتجات.',features:['لمسة نهائية نظيفة','تطبيق عملي','أحجام تعبئة متنوعة']}
+    {id:'laundry',name:'منظفات الملابس',category:'منظفات الملابس',image:'assets/images/products/laundry.svg',description:'حلول تنظيف للغسيل تجمع بين الفعالية والاعتمادية.',features:['تنظيف فعال','خيارات روائح متعددة','أحجام وتعبئات متنوعة']},
+    {id:'surface',name:'منظفات الأسطح',category:'منظفات الأسطح',image:'assets/images/products/surface.svg',description:'حلول عملية لتنظيف الأسطح المنزلية والمهنية.',features:['مناسب لأسطح متعددة','تركيبات عملية','خيارات تعبئة مختلفة']},
+    {id:'kitchen',name:'منظفات المطابخ',category:'منظفات المطابخ',image:'assets/images/products/kitchen.svg',description:'منتجات مخصصة لمهام التنظيف اليومية في المطبخ.',features:['إزالة فعالة للأوساخ','استخدام عملي','تصميمات تعبئة متعددة']},
+    {id:'freshener',name:'المعطرات',category:'المعطرات',image:'assets/images/products/freshener.svg',description:'روائح ومنتجات تعطير مصممة لتجربة منعشة ومتوازنة.',features:['روائح متنوعة','حلول منزلية متعددة','إمكانية تطوير روائح خاصة']},
+    {id:'polish',name:'منتجات التلميع',category:'التلميع',image:'assets/images/products/polish.svg',description:'حلول تلميع للعناية بالمظهر النهائي للأسطح والمنتجات.',features:['لمسة نهائية نظيفة','تطبيق عملي','أحجام تعبئة متنوعة']}
   ];
 
   const grid = document.querySelector('#productGrid');
