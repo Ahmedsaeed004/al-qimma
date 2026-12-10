@@ -44,6 +44,12 @@ button{cursor:pointer}
 .skip-link:focus{transform:none}
 
 .site-header{position:fixed;top:0;inset-inline:0;height:86px;z-index:1000;transition:.45s var(--ease);border-bottom:1px solid transparent}
+.site-header{color:var(--white)}
+.site-header.scrolled{color:var(--black)}
+.nav-links a{color:rgba(255,255,255,.82);transition:color .25s var(--ease)}
+.nav-links a:hover,.nav-links a.active{color:var(--white)}
+.site-header.scrolled .nav-links a{color:rgba(17,17,17,.76)}
+.site-header.scrolled .nav-links a:hover,.site-header.scrolled .nav-links a.active{color:var(--black)}
 .site-header.scrolled{background:rgba(255,255,255,.94);backdrop-filter:blur(18px);box-shadow:0 8px 30px rgba(0,0,0,.06);border-color:var(--border)}
 .navbar{height:100%;display:flex;align-items:center;justify-content:space-between;gap:28px}
 .brand{display:flex;align-items:center;gap:12px;min-width:max-content}
@@ -57,7 +63,7 @@ button{cursor:pointer}
 .nav-links a:hover::after,.nav-links a.active::after{width:100%}
 .header-cta{padding:12px 20px;border:1px solid var(--gold);font-weight:700;font-size:13px;transition:.35s var(--ease)}
 .header-cta:hover{background:var(--gold);color:#fff}
-.menu-toggle{display:none;background:none;border:0;width:44px;height:44px;position:relative}
+.menu-toggle{display:none;background:none;border:0;width:44px;height:44px;position:relative;color:inherit}
 .menu-toggle span{position:absolute;width:23px;height:1px;background:currentColor;right:10px;transition:.3s}
 .menu-toggle span:first-child{top:16px}.menu-toggle span:last-child{top:27px}
 .menu-toggle.active span:first-child{top:21px;transform:rotate(45deg)}

@@ -16,7 +16,8 @@
   .site-header{height:76px}
   .nav-links{position:fixed;top:76px;right:0;left:0;height:calc(100vh - 76px);background:#fff;display:flex;flex-direction:column;align-items:stretch;padding:28px 24px;gap:0;transform:translateX(100%);transition:.45s var(--ease);box-shadow:0 20px 50px rgba(0,0,0,.12)}
   .nav-links.open{transform:none}
-  .nav-links a{padding:16px 4px;border-bottom:1px solid var(--border);font-size:16px}
+  .nav-links a{padding:16px 4px;border-bottom:1px solid var(--border);font-size:16px;color:var(--black)}
+  .nav-links a:hover,.nav-links a.active{color:var(--black)}
   .nav-links a::after{display:none}
   .menu-toggle{display:block}
   .split,.contact-grid,.why-grid{grid-template-columns:1fr}
