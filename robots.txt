@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmedsaeed004.github.io/al-qimma/sitemap.xml

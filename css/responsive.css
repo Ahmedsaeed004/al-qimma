@@ -69,3 +69,9 @@
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+@media (max-width: 560px){
+  .wa-float{padding:9px 13px;font-size:12px;bottom:16px;left:16px}
+  .wa-float svg{width:16px;height:16px}
+  .back-top{bottom:72px;left:16px}
+  .brand-ribbon-track{font-size:12px;gap:18px}
+}
