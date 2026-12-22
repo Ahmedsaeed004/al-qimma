@@ -1,66 +1,56 @@
-# AL QIMMA — Premium Egyptian Manufacturing Website
+# Al Qimma — corporate website for a soap and detergents manufacturer
 
-واجهة Frontend فقط لشركة القمة، مبنية باستخدام HTML5 + CSS3 + Vanilla JavaScript.
+A five-page static website built for a real client: an Egyptian soap and detergents manufacturer. Arabic-first and RTL, with a product catalogue, the manufacturing story and a contact flow that hands the visitor over to WhatsApp.
 
-## التشغيل
+**Live:** https://alqimma-eg.github.io/al-qimma/ — the production site, hosted from the client's own GitHub account. This repository is the development copy.
 
-افتح `index.html` مباشرة في المتصفح. لا يوجد backend أو build step.
+![Al Qimma home page](docs/screenshot.jpg)
 
-## هيكل المشروع
+## Pages
 
-- `index.html` — الصفحة الرئيسية
-- `about.html` — من نحن
-- `products.html` — المنتجات والفلاتر والـ modal
-- `manufacturing.html` — التصنيع والجودة
-- `contact.html` — التواصل والنموذج
-- `css/style.css` — النظام الأساسي
-- `css/responsive.css` — responsive breakpoints
-- `css/animations.css` — animations
-- `js/main.js` — navbar / menu / form / back-to-top
-- `js/animations.js` — reveal + counters
-- `js/products.js` — product data / filters / modal
+| File | Page |
+|---|---|
+| `index.html` | home: hero, brand promise, product highlights |
+| `about.html` | about the factory |
+| `products.html` | product catalogue with category filters and a product modal |
+| `manufacturing.html` | production stages and quality |
+| `contact.html` | contact details and a contact form |
 
-## الصور
+## Stack
 
-ضع الصور الحقيقية في المسارات التالية:
+HTML5, CSS3 (custom properties, grid, no framework) and vanilla JavaScript, deployed on GitHub Pages. No backend, no build step, no dependencies.
 
-- `assets/images/hero.jpg`
-- `assets/images/factory.jpg`
-- `assets/images/brand-products.jpg`
-- `assets/images/products/soap.jpg`
-- `assets/images/products/laundry.jpg`
-- `assets/images/products/surface.jpg`
-- `assets/images/products/kitchen.jpg`
-- `assets/images/products/freshener.jpg`
-- `assets/images/products/polish.jpg`
+JavaScript handles the mobile menu, the product filter and modal, scroll reveals and counters, and the contact form. The site is static: the form composes the message in the visitor's mail client, and the floating button opens WhatsApp.
 
-إذا لم تكن الصورة موجودة، JavaScript/HTML يستخدم placeholder تلقائيًا في بطاقات المنتجات والصور الأساسية.
+## Run it locally
 
-## اللوجو
+```bash
+python -m http.server 8000
+```
 
-استبدل علامة `ق` المؤقتة داخل الـ HTML باللوجو الرسمي عند إضافة:
-`assets/images/logo.png`
+Then open http://localhost:8000.
 
-ولا يتم إعادة تصميم اللوجو داخل المشروع.
+## Structure
 
-## بيانات يجب استبدالها قبل الإطلاق
+```
+index.html / about.html / products.html / manufacturing.html / contact.html
+css/style.css         layout and components
+css/responsive.css    breakpoints
+css/animations.css    reveal and counter animations
+js/main.js            menu, form, back to top
+js/animations.js      scroll reveal and counters
+js/products.js        product data, filters, modal
+assets/images/        photography, logo and product art
+robots.txt, sitemap.xml
+```
 
-- أرقام الهاتف
-- رقم WhatsApp
-- البريد الإلكتروني
-- العنوان
-- ساعات العمل
-- روابط السوشيال
-- بيانات المصنع والأرقام الإحصائية
-- صور المصنع والمنتجات
-- بيانات المنتج الرسمية
+## Design notes
 
-## ملاحظات
+- Arabic-first and RTL, one accent colour on warm neutrals, Arabic display type paired with a Latin serif for headings.
+- Not a shop: no prices, no cart, no checkout. The buying path is a conversation on WhatsApp.
+- Product cards fall back to inline SVG art when a product photo is missing, so the grid never breaks while photography is being replaced.
 
-الموقع ليس متجرًا إلكترونيًا: لا توجد أسعار أو سلة شراء أو checkout.
+## Notes
 
-## بيانات التواصل الحالية
-
-- الهاتف: +20 10 91369855
-- البريد الإلكتروني: elqemma7@gmail.com
-- الموقع: https://maps.app.goo.gl/1amK3BhBRx4ZoRQS8?g_st=ac
+- Delivered to the client; the site now lives in the client's own repository and this repo is kept as the development snapshot.
+- Contact details on the page belong to the client and are edited by the client, not here.
